@@ -1,14 +1,8 @@
-\<!-- SOFT & ELEGANT GITHUB PROFILE — SANIA ZAHRA -->
-
-\<p align="center">
-&#x20; \<img src="./assets/sania_github_banner.png" width="100%" alt="Sania Zahra — Build, Design, Learn, Grow" />
-\</p>
+&#x20;\<p align="center">   \<img src="./assets/sania_github_banner.png" width="100%" alt="Sania Zahra" /> \</p>
 
 \<h1 align="center">Hello, I'm Sania Zahra! ♡\</h1>
 
-\<h3 align="center">
-&#x20; Computer Science Student · Developer · Creative Thinker
-\</h3>
+\<h3 align="center">Computer Science Student · Developer · Creative Thinker\</h3>
 
 \<p align="center">
 &#x20; \<i>Exploring technology, creating meaningful experiences, and learning something new every day.\</i>
@@ -106,8 +100,18 @@ A personal website developed to explore web design, frontend development, and in
 
 I'm always happy to connect with people who enjoy technology, design, learning, and building interesting things.
 
-\<p align="center">   \<a href="[https://github.com/SaniaZ1214](https://github.com/SaniaZ1214)">     \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-35495E?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Visit%20Profile-35495E?style=flat-square\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/sania-zahra-547487263/](https://www.linkedin.com/in/sania-zahra-547487263/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-758DA5?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-758DA5?style=flat-square\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/SaniaZ1214](https://github.com/SaniaZ1214)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-35495E?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Visit%20Profile-35495E?style=flat-square\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/sania-zahra-547487263/](https://www.linkedin.com/in/sania-zahra-547487263/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-758DA5?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-758DA5?style=flat-square\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-\<p align="center">   \<i>Build with curiosity. Design with purpose. Grow with consistency.\</i>   \<br/>   \<b>Thanks for stopping by! ♡\</b> \</p>
+\<p align="center">
+&#x20; \<i>Build with curiosity. Design with purpose. Grow with consistency.\</i>\<br/>
+&#x20; \<b>Thanks for stopping by! ♡\</b>
+\</p>
