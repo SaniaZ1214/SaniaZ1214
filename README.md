@@ -1,80 +1,113 @@
-<p align="center">
-  <img src="assets/sania_github_banner.png" width="100%" alt="Sania Zahra - Build, Design, Learn, Grow" />
-</p>
-# Hey there! 👋 I'm Sania Zahra
+\<!-- SOFT & ELEGANT GITHUB PROFILE — SANIA ZAHRA -->
 
-### Computer Science Student | Software Development | UI/UX Design
+\<p align="center">
+&#x20; \<img src="./assets/sania_github_banner.png" width="100%" alt="Sania Zahra — Build, Design, Learn, Grow" />
+\</p>
 
-I enjoy exploring how technology and creativity come together to solve real-world problems.
+\<h1 align="center">Hello, I'm Sania Zahra! ♡\</h1>
 
-I'm a Computer Science student interested in building useful software, designing intuitive user experiences, and understanding enterprise technology.
+\<h3 align="center">
+&#x20; Computer Science Student · Developer · Creative Thinker
+\</h3>
 
-I believe in learning by building, experimenting with ideas, and continuously improving my skills.
+\<p align="center">
+&#x20; \<i>Exploring technology, creating meaningful experiences, and learning something new every day.\</i>
+\</p>
 
 ---
 
-## ✨ About Me
+## 🌷 A Little About Me
 
-- 🎓 Computer Science undergraduate.
+I'm a Computer Science undergraduate who enjoys exploring the intersection of **technology, creativity, and problem-solving**.
+
+I love working on digital experiences, whether it's developing applications, exploring frontend technologies, or designing interfaces that are both intuitive and visually engaging.
+
+My interests extend to enterprise technology and business systems, particularly SAP. I'm always curious about how things work, eager to experiment with new ideas, and motivated to turn what I learn into something practical.
+
+- 🎓 Studying Computer Science.
 - 💻 Interested in software and frontend development.
-- 🎨 Exploring UI/UX design and Figma.
+- 🎨 Exploring UI/UX design and creative problem-solving.
 - 🏢 Gaining exposure to SAP and enterprise technology.
-- 🌱 Always learning, experimenting, and building new things.
-- 🚀 Interested in turning ideas into practical digital experiences.
+- 🌱 Learning, building, experimenting, and growing.
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-**Development**
-- Flutter & Dart
-- HTML, CSS & JavaScript
-- Next.js
+### Development
 
-**Design**
-- Figma
-- UI/UX Design
-- Wireframing & Prototyping
 
-**Enterprise Technology**
-- SAP MM
-- SAP PP
 
-**Other Interests**
-- Python
-- Data Analytics
-- Problem Solving
 
----
 
-## 🚀 Featured Projects
+\
 
-### PGI Campus Guard
-A campus security and attendance management project involving a Flutter application, anomaly detection, and a Next.js administration dashboard.
 
-### Coffee App
-A Flutter-based application exploring mobile application development and user interfaces.
+### Design
 
-### Portfolio Website
-A personal web development project built using HTML, CSS, and JavaScript.
+
+
+### Currently Learning
+
+
+
+\
+
+
+### Enterprise Technology
+
+- SAP Materials Management (MM)
+- SAP Production Planning (PP)
+
+*Practical exposure through enterprise technology internship and mock-system practice.*
 
 ---
 
-## 🌱 Currently Learning
+## ✨ Selected Projects
+
+A collection of projects that reflect my learning, interests, and development journey.
+
+### 🛡️ PGI Campus Guard
+
+A campus security and attendance management project combining mobile application development, backend functionality, anomaly detection, and an administrative dashboard.
+
+**Technologies:** Flutter · Dart · Next.js · Isolation Forest
+
+### ☕ Coffee App
+
+A Flutter-based mobile application project exploring mobile development and user interface implementation.
+
+**Technologies:** Flutter · Dart
+
+[Explore Repository →](https://github.com/SaniaZ1214/Coffee-App)
+
+### 🌐 Personal Portfolio Website
+
+A personal website developed to explore web design, frontend development, and interactive user experiences.
+
+**Technologies:** HTML · CSS · JavaScript
+
+[Explore Repository →](https://github.com/SaniaZ1214/portfolio)
+
+---
+
+## 🌱 Currently Exploring
 
 - Improving my frontend development skills.
-- Exploring UI/UX principles and design systems.
-- Strengthening my Git and GitHub workflow.
-- Exploring enterprise technology and software solutions.
+- Learning modern web technologies.
+- Strengthening my UI/UX design knowledge.
+- Exploring Python and data-related concepts.
+- Improving my Git and GitHub workflow.
+- Understanding enterprise systems and business processes.
 
 ---
 
-## 🤝 Let's Connect!
+## 💌 Let's Connect
 
-I'm always interested in learning, collaborating, and connecting with people in technology and design.
+I'm always happy to connect with people who enjoy technology, design, learning, and building interesting things.
 
-[GitHub](https://github.com/SaniaZ1214) · [LinkedIn](https://www.linkedin.com/in/sania-zahra-547487263/)
+\<p align="center">   \<a href="[https://github.com/SaniaZ1214](https://github.com/SaniaZ1214)">     \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-35495E?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Visit%20Profile-35495E?style=flat-square\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/sania-zahra-547487263/](https://www.linkedin.com/in/sania-zahra-547487263/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-758DA5?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-758DA5?style=flat-square\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
 
 ---
 
-*Build with curiosity. Design with purpose. Grow with consistency.* ✨
+\<p align="center">   \<i>Build with curiosity. Design with purpose. Grow with consistency.\</i>   \<br/>   \<b>Thanks for stopping by! ♡\</b> \</p>
