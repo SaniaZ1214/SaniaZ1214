@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/github-banner.png" width="100%" alt="Sania Zahra - Build, Design, Learn, Grow" />
+  <img src="assets/sania_github_banner.png" width="100%" alt="Sania Zahra - Build, Design, Learn, Grow" />
 </p>
 # Hey there! 👋 I'm Sania Zahra
 
